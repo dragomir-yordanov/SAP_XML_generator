@@ -1,0 +1,18 @@
+2025-09-10 16:50:27,110 - __main__ - INFO - Application started successfully
+2025-09-10 16:51:01,148 - __main__ - INFO - Successfully loaded CSV with encoding: utf-8
+2025-09-10 16:51:05,285 - __main__ - INFO - Successfully loaded CSV with encoding: utf-8
+2025-09-10 16:51:05,292 - __main__ - INFO - Generated XML file: ETZ175397143_10007.xml
+2025-09-10 16:51:05,305 - __main__ - INFO - Generated XML file: ETZ175397143_20007.xml
+2025-09-10 16:51:05,312 - __main__ - INFO - Generated XML file: ETZ175397143_30005.xml
+2025-09-10 16:51:05,319 - __main__ - INFO - Generated XML file: ETZ175397143_10008.xml
+2025-09-10 16:51:05,327 - __main__ - INFO - Generated XML file: ETZ175397143_20008.xml
+2025-09-10 16:51:18,305 - __main__ - INFO - Application closing
+2025-09-10 16:53:40,533 - __main__ - INFO - Application started successfully
+2025-09-10 16:53:47,508 - __main__ - INFO - Successfully loaded Excel file: Test1.2.xlsx
+2025-09-10 16:53:51,345 - __main__ - INFO - Successfully loaded Excel file: Test1.2.xlsx
+2025-09-10 16:53:51,350 - __main__ - ERROR - Failed to convert row to EmployeeData: Invalid date format: 2025-08-27 00:00:00
+2025-09-10 16:53:51,358 - __main__ - ERROR - Failed to convert row to EmployeeData: Invalid date format: 2025-08-27 00:00:00
+2025-09-10 16:53:51,365 - __main__ - ERROR - Failed to convert row to EmployeeData: Invalid date format: 2025-08-27 00:00:00
+2025-09-10 16:53:51,369 - __main__ - ERROR - Failed to convert row to EmployeeData: Invalid date format: 2025-09-08 00:00:00
+2025-09-10 16:53:51,378 - __main__ - ERROR - Failed to convert row to EmployeeData: Invalid date format: 2025-09-08 00:00:00
+2025-09-10 16:54:03,354 - __main__ - INFO - Application closing
